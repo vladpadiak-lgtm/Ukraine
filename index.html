@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Україна крізь століття — інтерактивна історія держави та її регіонів.">
+  <title>Україна крізь століття</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Arsenal:wght@400;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ornament" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="На головну"><span class="trident">✦</span><span>Україна</span></a>
+    <button class="menu-toggle" aria-label="Відкрити меню">Меню</button>
+    <nav><a href="#history">Історія</a><a href="#map">Області</a><a href="#culture">Культура</a><a href="#sources">Джерела</a></nav>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="hero-photo" role="img" aria-label="Український краєвид"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Від козацької держави до вільної країни</p>
+        <h1>Україна<br><em>крізь століття</em></h1>
+        <p class="lead">Жива історія землі, що зберігає памʼять у містах, степах, горах і людях.</p>
+        <a class="primary-button" href="#map">Дослідити регіони <span>→</span></a>
+      </div>
+      <div class="hero-stat"><strong>603 628</strong><span>км² історій</span></div>
+    </section>
+
+    <section class="intro section-pad reveal">
+      <p class="section-number">01 / Літопис</p>
+      <div><h2>Історія, яку<br>ми творимо разом</h2><p>Українська історія — це не пряма лінія, а мереживо досвідів різних земель. Від Гетьманщини й культурного відродження до відновлення незалежності та сучасної боротьби за свободу.</p></div>
+    </section>
+
+    <section id="history" class="timeline-section section-pad">
+      <div class="section-heading reveal"><p class="section-number">02 / Хронологія</p><h2>Чотири століття<br><em>незламності</em></h2></div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section id="map" class="map-section section-pad">
+      <div class="section-heading reveal"><p class="section-number">03 / Регіони</p><h2>Одна країна.<br><em>Безліч голосів.</em></h2><p>Наведіть на область, щоб побачити її назву. Натисніть, щоб відкрити докладну історію регіону та його центру.</p></div>
+      <div class="map-layout">
+        <div class="map-card reveal">
+          <div class="map-toolbar"><span>Інтерактивна мапа</span><span class="map-hint">Натисніть на область</span></div>
+          <div id="ukraine-map" class="map-container" aria-label="Інтерактивна мапа областей України"></div>
+          <div id="map-tooltip" class="map-tooltip" aria-live="polite"></div>
+        </div>
+        <aside class="region-preview reveal" id="region-preview">
+          <span class="preview-index">UA</span><p class="eyebrow">Оберіть територію</p><h3>Відкрийте історію свого краю</h3><p>24 області, Автономна Республіка Крим та міста зі спеціальним статусом — кожен регіон має власний характер.</p>
+        </aside>
+      </div>
+      <div class="region-list" id="region-list"></div>
+    </section>
+
+    <section id="culture" class="culture section-pad">
+      <div class="culture-grid">
+        <div class="culture-image large reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pysanka_Museum,_Kolomyia.jpg" alt="Музей писанкового розпису в Коломиї" loading="lazy"></div>
+        <div class="culture-copy reveal"><p class="section-number">04 / Спадщина</p><h2>Культура,<br><em>що говорить</em></h2><p>Вишивка й петриківський розпис, кобзарство й трембіта, деревʼяні церкви Карпат і конструктивізм Харкова — українська культура поєднує давні коди з постійним пошуком нового.</p><blockquote>«Борітеся — поборете!»<cite>Тарас Шевченко</cite></blockquote></div>
+        <div class="culture-image reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Petrykivka_painting.jpg" alt="Петриківський розпис" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section id="sources" class="sources section-pad">
+      <p class="section-number">05 / Далі читати</p><h2>Джерела й памʼять</h2>
+      <div class="source-links"><a href="https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CH%5CI%5CHistoryofUkraine.htm" target="_blank" rel="noopener">Енциклопедія України <span>↗</span></a><a href="https://esu.com.ua/" target="_blank" rel="noopener">Енциклопедія сучасної України <span>↗</span></a><a href="https://uinp.gov.ua/" target="_blank" rel="noopener">Український інститут національної памʼяті <span>↗</span></a><a href="https://localhistory.org.ua/" target="_blank" rel="noopener">Локальна історія <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer><div class="flag-line"><i></i><i></i></div><p>Україна крізь століття</p><p>Інтерактивний освітній проєкт · 2026</p><p>Мапа: © MapSVG / svg-maps, CC BY 4.0. Фото: Wikimedia Commons.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
